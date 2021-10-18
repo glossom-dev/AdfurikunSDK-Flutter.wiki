@@ -1,5 +1,5 @@
 ## pub.devから導入する方法
-※. [pub.dev]()から導入する方法は全てのアドネットワークが導入されます。<br>
+※. [pub.dev](https://pub.dev/packages/adfurikun)から導入する方法は全てのアドネットワークが導入されます。<br>
 ※. 特定のアドネットワークのみ導入したい場合は、[手動ダウンロードして導入する方法](#手動ダウンロードして導入する方法)をご利用下さい。
 1. 以下コマンドを実行してアドフリくんFlutterSDKをアプリに導入します。
 
@@ -8,7 +8,13 @@
       $ flutter pub get
       ```
 
-2. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
+2. iOSの場合、AdMobを使用する為 ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+
+    key | string
+    :--- | :---
+    `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
+
+3. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
       import 'package:adfurikun/adfurikun.dart';
@@ -118,7 +124,13 @@
         ```
     </details>
 
-5. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
+5. iOSでAdMobを使用する場合、 ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+
+    key | string
+    :--- | :---
+    `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
+
+6. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
       import 'package:adfurikun/adfurikun.dart';
