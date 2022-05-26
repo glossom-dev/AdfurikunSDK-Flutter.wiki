@@ -1,27 +1,6 @@
 # AdfurikunSdk
 
 ```dart
-void setUserGender(AdfurikunUserGender gender)
-```
-パラメータ | 説明
-:--- | :---
-`other` | その他
-`male` | 男性
-`female` | 女性
-
-アプリユーザーの性別を設定します。
-
----
-
-```dart
-void setUserAge(int age)
-```
-
-アプリユーザーの年齢を設定します。
-
----
-
-```dart
 void setSoundState(bool state)
 ```
 パラメータ | 説明
