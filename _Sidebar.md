@@ -34,6 +34,7 @@
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
   * [アドネットワークSDKの更新内容](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドネットワークSDKの更新内容)
 * Androidその他
+  * [[ProGuardの設定]]
   * [[64Kを超えるメソット数に達した時の設定]]
   * [アドネットワークSDKの更新内容](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドネットワークSDKの更新内容)
 
