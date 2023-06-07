@@ -26,18 +26,6 @@ void setTestMode(bool mode)
 ---
 
 ```dart
-void setUserConsent(bool hasUserConsent)
-```
-パラメータ | 説明
-:--- | :---
-`true` | 同意する
-`false` | 同意しない
-
-アプリユーザーのGDPR同意をを設定します。
-
----
-
-```dart
 void setRegion(AdfurikunOptionsRegion region)
 ```
 パラメータ | 説明
