@@ -58,11 +58,3 @@ Future<String> version()
 ```
 
 アドフリくんSDKのバージョン情報を返します。
-
----
-
-```dart
-void outputDetailedLog()
-```
-
-詳細なデバッグログを出力します。(iOSのみ)
