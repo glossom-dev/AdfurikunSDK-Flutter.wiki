@@ -20,8 +20,20 @@ void setTestMode(bool mode)
 `ture` | テストモード
 `false` | 本番モード
 
-広告をテストモードで配信するかを設定します。アプリをリリースする時は`false`にして下さい。<br>
+広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。<br>
 アドネットワークによって動作が異なります。詳細は<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/テストモード#テストモードで可能な機能">iOS</a>、<a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/テストモード#テストモードで可能な機能">Android</a>のドキュメントを参照ください。
+
+---
+
+```dart
+void setDebugMode(bool mode)
+```
+パラメータ | 説明
+:--- | :---
+`ture` | ON
+`false` | OFF
+
+アドフリくんSDKのDebug Logを出力するかを設定します。
 
 ---
 
@@ -38,6 +50,14 @@ void setRegion(AdfurikunOptionsRegion region)
 ただ、端末の設定によって国内のみ配信されるアプリケーションで地域を海外だと判断されて想定している配信情報が動作しないケースなどがあります。
 
 このように、アプリケーションが配信される地域が国内のみ、または海外のみの場合には端末の設定ではなくてアプリケーションで設定することで配信情報が正常に動くようになります。
+
+---
+
+```dart
+Future<String> version()
+```
+
+アドフリくんSDKのバージョン情報を返します。
 
 ---
 
