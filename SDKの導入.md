@@ -16,13 +16,15 @@ Flutter Plugin SDKはNative SDKをFlutter開発環境に合わせるもので、
       $ flutter pub get
       ```
 
-2. iOSの場合、AdMobを使用する為 ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+※ AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
 
-    key | string
-    :--- | :---
-    `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
+key | string
+:--- | :---
+`GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
 
-3. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
+</details>
+
+2. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
       import 'package:adfurikun/adfurikun.dart';
@@ -47,13 +49,15 @@ Flutter Plugin SDKはNative SDKをFlutter開発環境に合わせるもので、
       $ flutter pub get
       ```
 
-4. iOSでAdMobを使用する場合、 ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+※ AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
 
-    key | string
-    :--- | :---
-    `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
+key | string
+:--- | :---
+`GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
 
-5. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
+</details>
+
+4. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
       import 'package:adfurikun/adfurikun.dart';
