@@ -42,6 +42,7 @@
 * Android
   * [[ProGuardの設定]]
   * [[64Kを超えるメソット数に達した時の設定]]
+  * [[アドネットワーク別注意点]]
 * [FAQ](https://support.adfurikun.jp/hc/ja)
 
 ### その他
