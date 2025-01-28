@@ -26,12 +26,13 @@
   * [[AdfurikunSdkクラスの説明]]
   * [[開発サポート機能]]
 * [[Privacy設定について]]
+* [[同アドネットワークの複数枠(マルチゾーン)設定]]
 
 ### よくある質問
 * [[広告読み込みタイムアウト]]
 * [[フリークエンシーキャップ]]
 * iOS
-  * [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
+  * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
 * Android
   * [[ProGuardの設定]]

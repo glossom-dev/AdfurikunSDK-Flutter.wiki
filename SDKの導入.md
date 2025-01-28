@@ -12,7 +12,7 @@ Flutter Plugin SDKはNative SDKをFlutter開発環境に合わせるもので、
 1. 以下コマンドを実行してアドフリくんFlutterSDKをアプリに導入します。
 
       ```
-      $ flutter pub add adfurikun
+      $ flutter pub add adfurikunsdk
       $ flutter pub get
       ```
 
@@ -27,7 +27,7 @@ key | string
 2. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
-      import 'package:adfurikun/adfurikun.dart';
+      import 'package:adfurikunsdk/adfurikun.dart';
       ```
 
 ### 手動ダウンロードして導入する方法
@@ -37,7 +37,7 @@ key | string
 
       ```yaml
       dependencies:
-        adfurikun:
+        adfurikunsdk:
           path: ./adfurikunSDK_Flutter_moviereward
       ```
 
@@ -60,7 +60,7 @@ key | string
 4. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
-      import 'package:adfurikun/adfurikun.dart';
+      import 'package:adfurikunsdk/adfurikun.dart';
       ```
 
 ## Native SDKの導入方法
