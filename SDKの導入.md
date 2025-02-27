@@ -1,15 +1,15 @@
 # SDKの導入について
 
-Flutter環境のアドフリくんSDKを導入するには、アドフリくん Native SDKと Flutter Plugin SDKの2つを導入する必要があります。<br>
+Flutter 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「Plugin SDK」の2つを導入する必要があります。<br>
 
-Native SDKはiOSとAndroidそれぞれあり、アドフリくんが提供する全ての機能が実装されているものです。<br>
-Flutter Plugin SDKはNative SDKをFlutter開発環境に合わせるもので、アドフリくんの機能をFlutterでも使えるようにしています。<br><br>
+Native SDK は iOS と Android それぞれに存在し、アドフリくんが提供する全ての機能が実装されています。<br>
+Plugin SDK は Native SDK を Flutter 開発環境に適合させます。これにより、アドフリくんの機能を Flutter でも使用可能になります。
 
 ## Plugin SDKの導入方法
 
 ### pub.devから導入する方法
 
-1. 以下コマンドを実行してアドフリくんFlutterSDKをアプリに導入します。
+1. 以下コマンドを実行して Plugin SDK をアプリに導入します。
 
       ```
       $ flutter pub add adfurikunsdk
@@ -22,8 +22,6 @@ key | string
 :--- | :---
 `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
 
-</details>
-
 2. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
       ```
@@ -32,7 +30,7 @@ key | string
 
 ### 手動ダウンロードして導入する方法
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんFlutterSDKをダウンロードして解凍し、アプリディレクトリ内に移します。
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)から Plugin SDK をダウンロードして解凍し、アプリディレクトリ内に移します。
 2. アプリのpubspec.yamlを以下のように修正します。
 
       ```yaml
@@ -43,19 +41,17 @@ key | string
 
       ※. 「path:」には 1. でダウンロードした「adfurikunSDK_Flutter_moviereward」のパスを指定します。
 
-3. 以下コマンドを実行してアドフリくんFlutterSDKをアプリに導入します。
+3. 以下コマンドを実行して Plugin SDK をアプリに導入します。
 
       ```
       $ flutter pub get
       ```
 
-※ AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
-
-key | string
-:--- | :---
-`GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
-
-</details>
+> [!NOTE]
+> ※ AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+> key | string
+> :--- | :---
+> `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID
 
 4. アプリのDartコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。
 
@@ -82,8 +78,8 @@ CocoaPodsを利用しない場合には、[手動で追加する](https://github
 
 ### Android
 
-アドフリくん Android SDKの導入はGradleを使います。
+Android版の Native SDK の導入には Gradle を使用します。<br>
+導入方法については、[こちら](https://github.com/gree-glossom/gls-adfurikunsdk-android-manual/wiki/アドフリくんSDKの導入)のページの「1. 事前準備」〜「4. AdMob関連の設定」を参考にしてください。<br>
 
-導入については[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/SDKの組み込み)の内容を参考してください。
-
-また、アドフリくんSDKのバージョンに合わせた各アドネットワークの情報は[バージョンによる情報](https://github.com/glossom-dev/AdfurikunSDK-Android/tree/master)にもありますので、アプリケーションのGradleファイルに書いてください。
+#### ProGuard の設定
+アプリ側で ProGuard を使用する場合、[こちら](https://github.com/gree-glossom/gls-adfurikunsdk-android-manual/wiki/アドフリくんSDKの導入)のページの「5. ProGuardの設定」を参考にしてください。

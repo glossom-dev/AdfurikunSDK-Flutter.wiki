@@ -21,7 +21,7 @@
   * [[インタースティシャル広告クラスの説明]]
 * インフィード広告
   * [[インフィード広告実装方法]]
-  * [[インタースティシャル広告クラスの説明]]
+  * [[インフィード広告クラスの説明]]
 
 ### 広告SDKの追加実装
 * 広告共通設定クラス
@@ -37,8 +37,6 @@
   * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
 * Android
-  * [[ProGuardの設定]]
-  * [[64Kを超えるメソット数に達した時の設定]]
   * [[アドネットワーク別注意点]]
 * [FAQ](https://support.adfurikun.jp/hc/ja)
 

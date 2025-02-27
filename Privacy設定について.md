@@ -23,18 +23,17 @@ void setUserConsent(bool hasUserConsent)
 
  ### GDPR対応するアドネットワーク
 
- |アドネットワーク|
- | :-: |
- |AppLovin|
- |UnityAds|
- |AdColony|
- |Tapjoy|
- |Vungle|
- |Pangle|
- |AdMob|
- |IronSource|
- |Mintegral|
- |Fyber|
+|アドネットワーク|
+| :-: |
+|AdMob| 
+|AppLovin|
+|Fyber|
+|InMobi|
+|IronSource|
+|Mintegral|
+|Pangle|
+|UnityAds|
+|Vungle|
 
 
 ## COPPA関連設定方法
@@ -60,17 +59,15 @@ void setChildDirected(bool childDirected)
 
 |アドネットワーク|
 | :-: |
-|AppLovin|
-|UnityAds|
-|AdColony|
-|Tapjoy|
-|Vungle|
-|Pangle|
 |AdMob|
+|AppLovin|
+|Fyber|
+|InMobi|
 |IronSource|
 |Mintegral|
-|Fyber|
-
+|Pangle|
+|UnityAds|
+|Vungle|
 
 ## Google Families Policy関連設定方法（Androidのみ）
 
@@ -95,10 +92,10 @@ void setGoogleFamiliesPolicy(bool googleFamiliesPolicy)
 
 |アドネットワーク|
 | :-: |
-|AppLovin|
-|UnityAds|
-|AdColony|
-|Vungle|
 |AdMob|
-|IronSource|
+|AppLovin|
 |Fyber|
+|InMobi|
+|IronSource|
+|UnityAds|
+|Vungle|
