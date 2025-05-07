@@ -79,7 +79,7 @@ CocoaPodsを利用しない場合には、[手動で追加する](https://github
 ### Android
 
 Android版の Native SDK の導入には Gradle を使用します。<br>
-導入方法については、[こちら](https://github.com/gree-glossom/gls-adfurikunsdk-android-manual/wiki/アドフリくんSDKの導入)のページの「1. 事前準備」〜「4. AdMob関連の設定」を参考にしてください。<br>
+導入方法については、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入)のページの「1. 事前準備」〜「4. AdMob関連の設定」を参考にしてください。<br>
 
 #### ProGuard の設定
-アプリ側で ProGuard を使用する場合、[こちら](https://github.com/gree-glossom/gls-adfurikunsdk-android-manual/wiki/アドフリくんSDKの導入)のページの「5. ProGuardの設定」を参考にしてください。
+アプリ側で ProGuard を使用する場合、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入)のページの「5. ProGuardの設定」を参考にしてください。
