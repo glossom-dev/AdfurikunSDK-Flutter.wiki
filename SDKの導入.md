@@ -1,15 +1,15 @@
 # SDKの導入について
 
-Flutter 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「Plugin SDK」の2つを導入する必要があります。<br>
+Flutter 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「Flutter SDK」の2つを導入する必要があります。<br>
 
 Native SDK は iOS と Android それぞれに存在し、アドフリくんが提供する全ての機能が実装されています。<br>
-Plugin SDK は Native SDK を Flutter 開発環境に適合させます。これにより、アドフリくんの機能を Flutter でも使用可能になります。
+Flutter SDK は Native SDK を Flutter 開発環境に適合させます。これにより、アドフリくんの機能を Flutter でも使用可能になります。
 
-## Plugin SDKの導入方法
+## Flutter SDKの導入方法
 
 ### pub.devから導入する方法
 
-1. 以下コマンドを実行して Plugin SDK をアプリに導入します。
+1. 以下コマンドを実行して Flutter SDK をアプリに導入します。
 
       ```
       $ flutter pub add adfurikunsdk
@@ -30,7 +30,7 @@ key | string
 
 ### 手動ダウンロードして導入する方法
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)から Plugin SDK をダウンロードして解凍し、アプリディレクトリ内に移します。
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)から Flutter SDK (`adfurikunSDK_Flutter_moviereward_{バージョン番号}.zip`) をダウンロードして解凍し、アプリディレクトリ内に移します。
 2. アプリのpubspec.yamlを以下のように修正します。
 
       ```yaml
@@ -41,14 +41,14 @@ key | string
 
       ※. 「path:」には 1. でダウンロードした「adfurikunSDK_Flutter_moviereward」のパスを指定します。
 
-3. 以下コマンドを実行して Plugin SDK をアプリに導入します。
+3. 以下コマンドを実行して Flutter SDK をアプリに導入します。
 
       ```
       $ flutter pub get
       ```
 
 > [!NOTE]
-> ※ AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+> AdMobを使用する場合、iOSでは ios/Runner/Info.plistに以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
 > key | string
 > :--- | :---
 > `GADApplicationIdentifier ` | AdMobの管理画面で作成したアプリID

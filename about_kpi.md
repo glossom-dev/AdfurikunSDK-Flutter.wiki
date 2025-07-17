@@ -3,15 +3,16 @@
 アドフリくんでは、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
 
 ## Method説明
-```dart
-AdfurikunEventSender Class
+特定のタイミングで`AdfurikunEventSender`クラスの`sendApplicationLog`関数を呼び出す事で、KPI 分析用のイベントを送信します。
 
+```dart
 static void sendApplicationLog(String log, String appId)
 ```
 
-AdfurikunEventSenderクラスのStatic Methodとして**sendApplicationLog**という関数があります。log引数にアプリケーションのアクション文字列をパラメータとして渡すとアドフリくんSDKはKPI分析用のEventを送信します。
-
-log引数に渡す文字列は以下の例をご参考ください。
+|パラメータ|説明|
+| :--: | :-- |
+|`log`|アプリケーションアクション文字列（下記の表を参照）|
+|`appId`|広告枠ID|
 
 ### アプリケーションアクション文字列の例
 
@@ -50,16 +51,48 @@ log引数に渡す文字列は以下の例をご参考ください。
 
 ## 再生時の追加情報送信
 
-  再生情報の中にアプリケーションのユーザ情報など追加情報を設定することでKPI分析を行う際により正確・多様な分析ができるようになります。
-  playWithCustomParams関数のCustom Parameter引数を利用して追加情報送信ができます。
+動画リワード広告の再生時に、`AdfurikunReward`クラス（インタースティシャル広告の場合は`AdfurikunInterstitial`）の
+`play`関数の代わりに`playWithCustomParams`関数を使用することで、アドフリくんのサーバーに追加情報を送信することができます。<br>
+これにより、KPI分析を行う際により正確・多様な分析ができるようになります。
+
+  ```dart
+    void playWithCustomParams(Map<String, String> customParams)
+  ```
+
+### Sample Code
 
   ```dart
     Map<String, String> customParam = { "user_hash" : "abcdef" };
     reward.playWithCustomParams(customParam);
   ```
 
-  Custom ParameterはMapタイプでキーは別途決められたものはありませんので、実装の前にGlossomの担当者とご相談下さい。また、よく使われるキーは下記になります。
+`customParams` は Map タイプですが、特に予め決められたキーは存在しません。<br>
+実装の前にアドフリくんの担当者とご相談下さい。<br>
+また、よく使われるキーは下記になります。
 
-  |キー|説明|
-  | :--: | :-- |
-  |user_hash|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
+|キー|説明|
+| :--: | :-- |
+|"user_hash"|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
+
+
+## DAUの計測
+
+アプリケーション起動時に`AdfurikunEventSender`クラスの`logApplicationLaunched`関数を呼び出す事で、より正確なDAUを計測できます。
+
+```cpp
+  static void logApplicationLaunched(List<String> appIds, String? userId)
+```
+
+|パラメータ|説明|
+| :--: | :-- |
+|`appIds`|DAUを計測する全ての広告枠IDを含む配列|
+|`userId`|アプリケーション側で発行する、ユーザーを一意に識別するID。<br>nullの場合は、アドフリくんSDK側で自動的に発行されるIDが使用されます|
+
+### Sample Code
+
+```cpp
+  List<String> appIds = ['appId1', 'appId2', 'appId3'];
+  String? userId = 'user_123';
+
+  AdfurikunEventSender.logApplicationLaunched(appIds, userId);
+```

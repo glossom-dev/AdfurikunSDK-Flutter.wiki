@@ -1,4 +1,4 @@
-## Plugin SDKの更新
+## Flutter SDKの更新
 
 ## 1.9.0以前のバージョンから更新する場合
 
@@ -23,9 +23,9 @@
 
 ### 手動ダウンロードして導入した場合
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんFlutterSDKをダウンロードして解凍します
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)から Flutter SDK (`adfurikunSDK_Flutter_moviereward_{バージョン番号}.zip`) をダウンロードして解凍します。
 
-2. 既存のadfurikunSDK_Flutter_movierewardフォルダと入れ替えます
+2. 既存の「adfurikunSDK_Flutter_moviereward」フォルダと入れ替えます。
 
 3. アプリのpubspec.yamlファイル内の「adfurikun」部分を「adfurikunsdk」に修正します<br>
 
@@ -68,7 +68,7 @@
 
 ### pub.devから導入した場合
 
-1. 以下コマンドを実行してアドフリくんFlutterSDKを最新版にアップデートします。
+1. 以下コマンドを実行して Flutter SDK を最新版にアップデートします
 
       ```
       $ flutter pub upgrade adfurikunsdk
@@ -76,13 +76,13 @@
 
 ### 手動ダウンロードして導入した場合
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんFlutterSDKをダウンロードして解凍します。
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)から Flutter SDK (`adfurikunSDK_Flutter_moviereward_{バージョン番号}.zip`) をダウンロードして解凍します
 
-2. 既存のadfurikunSDK_Flutter_movierewardフォルダと入れ替えます。
+2. 既存の「adfurikunSDK_Flutter_moviereward」フォルダと入れ替えます
 
 
 ## Native SDKの更新
 
-Plugin SDKだけではアドフリくんは正常に動作しません。Plugin SDKを新たに導入した時、更新した時、Native SDKで更新があった時にはNative SDKの更新が必要です。
+Flutter SDKだけではアドフリくんは正常に動作しません。Flutter SDK を新たに導入した時、更新した時、Native SDK で更新があった時には Native SDK の更新が必要です
 
 更新については[SDKの導入](SDKの導入)の方に詳細内容がありますので参考してください。
