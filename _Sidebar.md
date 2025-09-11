@@ -41,4 +41,5 @@
 
 ### その他
 * [[エラーコードリファレンス]]
+* [[WebViewアプリ連携方法]]
 * [※【重要】1.7.0からのNative SDK導入方法変更について](https://github.com/glossom-dev/AdfurikunSDK-Flutter/wiki/1.7.0からのNativeSDK導入方法変更について)
