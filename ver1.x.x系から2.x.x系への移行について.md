@@ -11,6 +11,7 @@ typedef AdfurikunRewardListener(
     String? appId,
     String? adNetworkKey,
     int? errorCode,
+    int? errorMessage,
     List<AdNetworkError>? adNetworkErrorList,
     bool? isRewarded);
 ```

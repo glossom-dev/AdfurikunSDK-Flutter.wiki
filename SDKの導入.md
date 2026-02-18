@@ -72,14 +72,66 @@ Native SDKはCocoaPodsとMavenを使って導入ができます。
 ```
 
 CocoaPodsで導入する方法については[こちら](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドフリくんSDKの導入#CocoaPodsを使う場合)の内容に詳しく書いてあります。<br>
-特定バージョンを導入するとか、アプリケーションに導入するアドネットワークのみ導入するなど開発環境に合わせて導入をしてください。
-
-CocoaPodsを利用しない場合には、[手動で追加する](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドフリくんSDKの導入#手動で追加する場合)方法もありますので確認してください。
+特定バージョンを導入するとか、アプリケーションに導入するアドネットワークのみ導入するなど開発環境に合わせて導入をしてください。<br>
+↓アドフリくん iOS SDK 4.3.0verを導入する際は以下のようになります。
+```
+# AdMob以外の全アドネットワークを導入する例です。アドネットワークを個別に指定しない場合、デフォルトで全アドネットワークが導入されます。
+  pod 'AdfurikunSDK-iOS/Afio', '4.3.0'
+  pod 'AdfurikunSDK-iOS/AppLovin', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Five', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Fyber', '4.3.0'
+  pod 'AdfurikunSDK-iOS/InMobi', '4.3.0'
+  pod 'AdfurikunSDK-iOS/ironSource', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Maio', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Mintegral', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Pangle', '4.3.0'
+  pod 'AdfurikunSDK-iOS/UnityAds', '4.3.0'
+  pod 'AdfurikunSDK-iOS/Vungle', '4.3.0'
+```
 
 ### Android
 
 Android版の Native SDK の導入には Gradle を使用します。<br>
 導入方法については、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入)のページの「1. 事前準備」〜「4. AdMob関連の設定」を参考にしてください。<br>
+↓アドフリくん Android SDK 4.3.0verを導入する際は以下になります。
+ ```
+・android/build.gradleのallprojectsのrepositoriesに下記のコードを追加します
+
+        google()
+        mavenCentral()
+        maven { url "https://imobile-maio.github.io/maven" }                                            // Maio
+        maven { url 'https://github.com/amoad/amoad-android-sdk-maven/raw/master/' }                    // Afio
+        maven { url 'https://artifact.bytedance.com/repository/pangle' }                                // Pangle
+        maven { url 'https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea' }   // Mintegral
+        maven { url 'https://github.com/glossom-dev/AdfurikunSDK-Android/raw/master' }                  // Adfurikun    
+
+・android/app/build.gradleのdependenciesに下記のコードを追加します
+
+    // AndroidXライブラリ
+    implementation 'androidx.annotation:annotation:1.3.0'
+    implementation 'androidx.appcompat:appcompat:1.3.1'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+    implementation "androidx.constraintlayout:constraintlayout:2.1.0"
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.1.0'
+    // GoogleServiceAds
+    implementation 'com.google.android.gms:play-services-ads:23.2.0'        // AdMobを利用する場合
+    // Kotlin
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.0.0'
+    // Adfurikun
+    implementation 'jp.adfully:adfurikunsdk:4.3.0'
+    // 各アドネットワーク追記
+    implementation 'com.applovin:applovin-sdk:13.5.1'                       // AppLovin
+    implementation 'com.unity3d.ads:unity-ads:4.16.5'                       // UnityAds
+    implementation 'com.maio:android-sdk-v2:2.0.8@aar'                      // Maio
+    implementation 'com.vungle:vungle-ads:7.6.3'                            // Vungle
+    implementation 'com.linecorp.adsnetwork:fivead:2.9.20251028'            // Five
+    implementation 'com.amoad:amoad-sdk:5.2.31'                             // Afio
+    implementation 'com.pangle.global:pag-sdk:7.8.0.8'                      // Pangle
+    implementation 'com.unity3d.ads-mediation:mediation-sdk:9.2.0'          // IronSource
+    implementation 'com.mbridge.msdk.oversea:mbridge_android_sdk:17.0.61'   // Mintegral
+    implementation 'com.fyber:marketplace-sdk:8.4.2'                        // Fyber
+    implementation 'com.inmobi.monetization:inmobi-ads-kotlin:11.1.0'       // InMobi
+ ```
 
 #### ProGuard の設定
 アプリ側で ProGuard を使用する場合、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入)のページの「5. ProGuardの設定」を参考にしてください。
