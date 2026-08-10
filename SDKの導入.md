@@ -61,9 +61,42 @@ key | string
 
 ## Native SDKの導入方法
 
-Native SDKはCocoaPodsとMavenを使って導入ができます。
+Native SDKはiOSはSwift Package Manager(SPM)またはCocoaPods、AndroidはMavenを使って導入ができます。
 
 ### iOS
+
+導入方法はアドフリくんFlutter SDKのバージョンによって異なります。**Flutter SDK 2.2.0以上の場合はSPM**、**2.2.0未満の場合はCocoaPods**を使って導入してください。
+
+<details open>
+<summary><u><b>Flutter SDK 2.2.0以上の場合（SPM）</b></u></summary>
+
+アプリケーションのXcodeプロジェクト（`ios/Runner.xcodeproj`）にSwift Package Manager(SPM)を使ってアドフリくん iOS SDKを導入します。
+
+```
+  https://github.com/glossom-dev/Adfurikun-SPM-Core
+```
+
+SPMで導入する方法については[こちら](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドフリくんSDKの導入#swift-package-managerを使う場合)の内容に詳しく書いてあります。<br>
+アプリケーションに導入するアドネットワークのみ導入するなど開発環境に合わせて導入をしてください。**Dependency Rule** には **[Up to Next Major Version]** を選択することをおすすめします。<br>
+↓アドフリくん iOS SDK 4.4.0verを導入する際は以下のようになります。
+```
+  https://github.com/glossom-dev/Adfurikun-SPM-Afio      : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-AppLovin  : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Five      : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Fyber     : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-InMobi    : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Maio      : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Mintegral : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Pangle    : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-UnityAds  : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Vungle    : 4.4.0
+  https://github.com/glossom-dev/Adfurikun-SPM-AdMob     : 4.4.0
+```
+
+</details>
+
+<details>
+<summary><u><b>Flutter SDK 2.2.0未満の場合（CocoaPods）</b></u></summary>
 
 アプリケーションで管理しているPodfileを使ってアドフリくん iOS SDKを導入します。
 
@@ -88,6 +121,8 @@ CocoaPodsで導入する方法については[こちら](https://github.com/glos
   pod 'AdfurikunSDK-iOS/UnityAds', '4.3.0'
   pod 'AdfurikunSDK-iOS/Vungle', '4.3.0'
 ```
+
+</details>
 
 ### Android
 
