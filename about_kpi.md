@@ -3,7 +3,7 @@
 アドフリくんでは、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
 
 ## Method説明
-特定のタイミングで`AdfurikunEventSender`クラスの`sendApplicationLog`関数を呼び出す事で、KPI 分析用のイベントを送信します。
+特定のタイミングで`AdfurikunEventSender`クラスの`sendApplicationLog`関数を呼び出す事で、KPI 分析用のデータを送信します。
 
 ```dart
 static void sendApplicationLog(String log, String appId)
@@ -19,8 +19,8 @@ static void sendApplicationLog(String log, String appId)
 |ApplicationLog|説明|
 | :--: | :-- |
 |"show_cm_popup"|広告を再生するボタンが表示された時|
-|"click_cm_popup"|ユーザが再生ボタンをタッチした時|
-|"not_ready_alert"|広告の準備が間に合わなくて、アプリケーションの方でユーザに広告の準備ができなかったことをポップアップで表示した時|
+|"click_cm_popup"|ユーザーが再生ボタンをタッチした時|
+|"not_ready_alert"|広告の準備が間に合わなくて、アプリケーションの方でユーザーに広告の準備ができなかったことをポップアップで表示した時|
 |"reward_completed"|広告再生完了後、アプリケーションで報酬付与を成功した時|
 |"reward_error"|広告再生完了後、アプリケーションで報酬付与を失敗した時|
 |"page_before_show_cm" |広告視聴するポップアップが表示される1つ前の画面が表示された時|
@@ -72,7 +72,7 @@ static void sendApplicationLog(String log, String appId)
 
 |キー|説明|
 | :--: | :-- |
-|"user_hash"|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
+|"user_hash"|アプリケーションに登録されているユーザーID、またはそれに相当するHash値|
 
 
 ## DAUの計測

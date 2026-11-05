@@ -86,3 +86,7 @@
 Flutter SDKだけではアドフリくんは正常に動作しません。Flutter SDK を新たに導入した時、更新した時、Native SDK で更新があった時には Native SDK の更新が必要です
 
 更新については[SDKの導入](SDKの導入)の方に詳細内容がありますので参考してください。
+
+### ProGuardの設定の更新
+
+Androidでアプリ側のProGuardを有効にしている場合、設定を[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/ProGuardの設定)の記載の通りに更新してください。

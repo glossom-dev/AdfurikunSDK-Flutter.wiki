@@ -13,10 +13,10 @@ EU 圏内のユーザーに対してのみ、同意状況に応じてこの API 
 static void setUserConsent(bool hasUserConsent)
 ```
 
- `hasUserConsent` | ユーザが個人情報使用について同意しているか
+ `hasUserConsent` | ユーザーが個人情報使用について同意しているか
  :--- | :---
- `true` | EU 圏内のユーザが個人情報使用について同意している
- `false` | EU圏内のユーザが個人情報使用について同意してない
+ `true` | EU 圏内のユーザーが個人情報使用について同意している
+ `false` | EU圏内のユーザーが個人情報使用について同意してない
 
  ### GDPR対応するアドネットワーク
 
@@ -32,6 +32,12 @@ static void setUserConsent(bool hasUserConsent)
 |UnityAds|
 |Vungle|
 
+> [!NOTE]
+> アドフリくんSDK 4.5.0 以降、Pangle への反映は OS によって異なります。<br>
+> 4.5.0 で使用する Pangle SDK では、GDPR の同意状況を設定する API が提供されていないためです。
+> - Android: `hasUserConsent` の設定は、Pangle に反映されません。
+> - iOS: `hasUserConsent` の設定が、Pangle の「パーソナライズ広告への同意 (PAConsent)」として反映されます。
+
 ## COPPA関連設定方法
 
 アプリをリリースするにあたり、COPPA への対応が必要な場合は、以下の API を使用して設定を行ってください。<br>
@@ -45,7 +51,7 @@ static void setUserConsent(bool hasUserConsent)
 static void setChildDirected(bool isChildDirected)
 ```
 
-`isChildDirected` | ユーザが13歳未満かを設定
+`isChildDirected` | ユーザーが13歳未満かを設定
 :--- | :---
 `true` | COPPA に準拠し、個人情報を使用せずに広告を配信する
 `false` | COPPA の対象外として、個人情報を利用した広告配信が可能になる

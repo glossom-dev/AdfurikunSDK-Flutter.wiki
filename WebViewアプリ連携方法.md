@@ -64,7 +64,7 @@ Flutter側では、`WebViewController`の`addJavaScriptChannel`関数を使用�
   }
 ```
 
-このコードでは、`loadHandler`と`playHandler`という2つのJavaScript Channelを設定し、それぞれでアドフリくんのリワード広告の読み込み、再生を行なっています。アドフリくんのリワード広告実装の詳細は[動画リワード広告実装方法](https://github.com/glossom-dev/AdfurikunSDK-Flutter/wiki/動画リワード広告実装方法)を参考にして下さい。
+このコードでは、`loadHandler`と`playHandler`という2つのJavaScript Channelを設定し、それぞれでアドフリくんの動画リワード広告の読み込み、再生を行なっています。アドフリくんの動画リワード広告実装の詳細は[動画リワード広告実装方法](https://github.com/glossom-dev/AdfurikunSDK-Flutter/wiki/動画リワード広告実装方法)を参考にして下さい。
 
 # Flutter→Web連携方法
 
